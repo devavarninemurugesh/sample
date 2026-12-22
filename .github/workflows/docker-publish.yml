@@ -31,7 +31,7 @@ jobs:
       - name: Build and push image
         uses: docker/build-push-action@v6
         with:
-          context: .
-          file: ./Dockerfile
+          context: ./sample-app/sample-app
+          file: ./sample-app/sample-app/Dockerfile
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/sample-repo:latest
